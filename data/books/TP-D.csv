@@ -1,0 +1,4 @@
+ref,date,type,description,amount_kes,etims_invoice_no,account
+DS-001,2026-06-05,sale,Office stationery supply — Jina Bora Offices,11600,INV-D-001,Sales
+DS-002,2026-06-16,sale,Bulk paper order — Mto Wema Academy,46400,INV-D-002,Sales
+DP-001,2026-06-19,purchase,Stationery stock (PUR-D-001),23200,E-D-001,Purchases

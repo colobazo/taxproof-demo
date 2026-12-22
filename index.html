@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taxproof — firm console</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#/console">
+      <span class="brand-mark">T</span>
+      <span class="brand-text"><strong>Taxproof</strong><em>v0.1 · working papers</em></span>
+    </a>
+    <nav class="nav" id="sidenav">
+      <a href="#/console" data-nav="console">Firm console</a>
+      <a href="#/rules" data-nav="rules">Encoded rules</a>
+    </nav>
+    <div class="side-label">Clients <span id="side-count">8</span></div>
+    <div class="side-clients" id="side-clients"></div>
+    <div class="side-foot">
+      <span class="chip-dark">Working date 2026-07-05</span>
+      <p>Offline · 127.0.0.1:4173<br>Synthetic data only · no live KRA calls</p>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-title" id="topbar-title">Firm console</div>
+      <div class="topbar-mobile">
+        <span class="brand-mark">T</span>
+        <span class="tname">Taxproof</span>
+        <nav class="mnav" id="mnav">
+          <a href="#/console" data-nav="console">Console</a>
+          <a href="#/rules" data-nav="rules">Rules</a>
+        </nav>
+        <select class="mclient" id="mclient" aria-label="Jump to client"></select>
+      </div>
+      <div class="topbar-right">
+        <span class="chip"><span class="chip-lbl">Working date </span><b id="chip-today">2026-07-05</b></span>
+        <span class="chip chip-quiet">Synthetic data</span>
+        <span class="chip chip-quiet">Offline</span>
+      </div>
+    </header>
+    <div class="disclaimer-strip"><span class="dot"></span><span id="disclaimer-text">Working paper for a licensed accountant — not a tax opinion.</span></div>
+    <main id="view" class="view"><p class="muted" style="padding:24px 0">Loading seed data…</p></main>
+    <footer class="footer">
+      <span>Taxproof v0.1 · working papers for a licensed accountant · synthetic demo data</span>
+      <span id="footer-note">Working date 2026-07-05 · offline · 127.0.0.1:4173</span>
+    </footer>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

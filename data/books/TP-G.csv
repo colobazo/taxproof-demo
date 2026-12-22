@@ -1,0 +1,4 @@
+ref,date,type,description,amount_kes,etims_invoice_no,account
+GS-001,2026-06-02,sale,Pharmacy counter sales,116000,INV-G-001,Sales
+GS-002,2026-06-13,sale,Clinic supply — Mto Wema Clinic,58000,INV-G-002,Sales
+GP-001,2026-06-10,purchase,Pharmaceutical stock (PUR-G-001),46400,E-G-001,Purchases

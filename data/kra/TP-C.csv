@@ -1,0 +1,6 @@
+ref,date,type,description,amount_kes,etims_invoice_no,valid_etims
+CS-001,2026-06-02,sale,Steel fabrication — Jina Bora Builders,116000,INV-C-001,yes
+CS-002,2026-06-06,sale,Repair job — Mto Wema Estates,58000,INV-C-002,yes
+CS-003,2026-06-10,sale,Gate fabrication,34800,INV-C-003,yes
+CP-002,2026-06-12,purchase,Steel fixings (PUR-C-002),34800,E-C-002,yes
+PUR-C-900,2026-06-23,purchase,Steel stock — eTIMS invoice not in client books,23200,E-C-900,yes

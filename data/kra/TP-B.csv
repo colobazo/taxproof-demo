@@ -1,0 +1,9 @@
+ref,date,type,description,amount_kes,etims_invoice_no,valid_etims
+BS-001,2026-06-02,sale,Tomato and onion supply — Jina Bora Traders,116000,INV-B-001,yes
+BS-003,2026-06-09,sale,Wholesale vegetable basket — Safi Market,174000,INV-B-003,yes
+BS-004,2026-06-13,sale,Retail stall sales,34800,INV-B-004,yes
+BS-005,2026-06-17,sale,Fruit crate supply — Upendo Catering,81200,INV-B-005,yes
+BS-007,2026-06-27,sale,Counter sales,11600,INV-B-007,yes
+BP-001,2026-06-06,purchase,Packaging and crates (PUR-B-001),46400,E-B-001,yes
+BP-002,2026-06-15,purchase,Transport and cooling (PUR-B-002),23200,E-B-002,yes
+INV-B-900,2026-06-24,sale,eTIMS invoice with no books entry,69600,INV-B-900,yes

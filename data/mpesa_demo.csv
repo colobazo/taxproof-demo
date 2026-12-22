@@ -1,0 +1,22 @@
+date,details,paid_in,paid_out,balance,receipt
+2026-06-01,Opening balance — M-Pesa business wallet,0,0,42000,-
+2026-06-02,Lipa na M-Pesa Buy Goods — Till 700111,18500,0,60500,SYN-0001
+2026-06-02,Transaction Charge — Buy Goods,0,45,60455,SYN-0001
+2026-06-03,Fuliza drawdown — M-Pesa overdraft,3000,0,63455,SYN-0002
+2026-06-04,Paybill 888111 — Mwamba Energy Ltd (power),0,7400,56055,SYN-0003
+2026-06-05,Lipa na M-Pesa Buy Goods — Till 700111,11600,0,67655,SYN-0004
+2026-06-06,Send Money — J. Synthetic (petty cash),0,2500,65155,SYN-0005
+2026-06-07,M-Shwari deposit,0,5000,60155,SYN-0006
+2026-06-08,Agent deposit — Agent 112233,15000,0,75155,SYN-0007
+2026-06-09,Paybill 777222 — Safi Water Services,0,3200,71955,SYN-0008
+2026-06-10,Fuliza repayment — M-Pesa overdraft,0,3000,68955,SYN-0009
+2026-06-11,Transaction Charge — Paybill,0,60,68895,SYN-0010
+2026-06-12,Lipa na M-Pesa Buy Goods — Till 700111,23200,0,92095,SYN-0011
+2026-06-13,M-Shwari withdrawal,0,4000,88095,SYN-0012
+2026-06-14,Agent withdrawal — Agent 445566,0,8000,80095,SYN-0013
+2026-06-15,Till 700111 settlement — counter sales,8700,0,88795,SYN-0014
+2026-06-16,Transaction Charge — Send Money,0,23,88772,SYN-0015
+2026-06-17,Paybill 666333 — Kipande Hardware Supplies (steel),0,46400,42372,SYN-0016
+2026-06-18,Lipa na M-Pesa Buy Goods — Till 700111,34800,0,77172,SYN-0017
+2026-06-19,M-Shwari loan disbursement,12000,0,89172,SYN-0018
+2026-06-20,M-Shwari loan repayment,0,12500,76672,SYN-0019

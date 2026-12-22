@@ -1,0 +1,8 @@
+ref,date,type,description,amount_kes,etims_invoice_no,valid_etims
+AS-001,2026-06-03,sale,Stock feed supply — Jina Bora Traders,116000,INV-A-001,yes
+AS-002,2026-06-08,sale,Hardware counter sales,58000,INV-A-002,yes
+AS-003,2026-06-14,sale,Bulk cement order — Mto Wema Builders,232000,INV-A-003,yes
+AS-004,2026-06-21,sale,Retail till sales,34800,INV-A-004,yes
+AP-001,2026-06-05,purchase,Supplier stock — packaging (PUR-A-001),46400,E-A-001,yes
+AP-002,2026-06-11,purchase,Freight and delivery (PUR-A-002),23200,E-A-002,yes
+AP-003,2026-06-18,purchase,Hardware stock replenishment (PUR-A-003),92800,E-A-003,yes

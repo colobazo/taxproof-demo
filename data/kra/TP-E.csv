@@ -1,0 +1,4 @@
+ref,date,type,description,amount_kes,etims_invoice_no,valid_etims
+ES-001,2026-06-04,sale,Haulage job — Jina Bora Traders,34800,INV-E-001,yes
+ES-002,2026-06-15,sale,Local delivery runs,34800,INV-E-002,yes
+EP-001,2026-06-17,purchase,Diesel and lubricants (PUR-E-001),23200,E-E-001,yes

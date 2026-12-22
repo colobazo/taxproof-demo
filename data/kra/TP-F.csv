@@ -1,0 +1,5 @@
+ref,date,type,description,amount_kes,etims_invoice_no,valid_etims
+FS-001,2026-06-03,sale,Bread supply — Jina Bora Hotels,58000,INV-F-001,yes
+FS-002,2026-06-09,sale,Retail counter sales,34800,INV-F-002,yes
+FS-003,2026-06-17,sale,Event order — Mto Wema Academy,23200,INV-F-003,yes
+FP-001,2026-06-11,purchase,Flour and packaging (PUR-F-001),23200,E-F-001,yes

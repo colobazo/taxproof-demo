@@ -1,0 +1,5 @@
+ref,date,type,description,amount_kes,etims_invoice_no,account
+HS-001,2026-06-04,sale,Banner and signage print — Jina Bora Traders,232000,INV-H-001,Sales
+HS-002,2026-06-12,sale,Booklet print run — Mto Wema Academy,92800,INV-H-002,Sales
+HS-003,2026-06-24,sale,Counter print jobs,34800,INV-H-003,Sales
+HP-001,2026-06-08,purchase,Paper and ink stock (PUR-H-001),69600,E-H-001,Purchases

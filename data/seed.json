@@ -1,0 +1,38 @@
+{
+  "product": "Taxproof",
+  "version": "0.1",
+  "today": "2026-07-05",
+  "period": "June 2026",
+  "disclaimer": "Working paper for a licensed accountant — not a tax opinion.",
+  "firm": "Synthetic demo firm — 8 SME clients",
+  "clients": [
+    { "code": "TP-A", "name": "Zamani Hardware Ltd", "pin": "P0000000AX", "turnover": 6960000, "regimes": ["VAT", "PAYE"], "entity": "company", "sector": "Hardware retail" },
+    { "code": "TP-B", "name": "Bahari Fresh Produce Ltd", "pin": "P0000000BX", "turnover": 12000000, "regimes": ["VAT", "PAYE"], "entity": "company", "sector": "Fresh produce wholesale" },
+    { "code": "TP-C", "name": "Kipande Ridge Engineering Ltd", "pin": "P0000000CX", "turnover": 9600000, "regimes": ["VAT", "PAYE"], "entity": "company", "sector": "Steel fabrication" },
+    { "code": "TP-D", "name": "Tembo Stationery Supplies Ltd", "pin": "P0000000DX", "turnover": 3200000, "regimes": ["TOT"], "entity": "company", "sector": "Stationery supply" },
+    { "code": "TP-E", "name": "Mwamba Logistics Ltd", "pin": "P0000000EX", "turnover": 7200000, "regimes": ["VAT", "PAYE"], "entity": "company", "sector": "Haulage & delivery" },
+    { "code": "TP-F", "name": "Nyota Bakery Ltd", "pin": "P0000000FX", "turnover": 4100000, "regimes": ["TOT", "PAYE"], "entity": "company", "sector": "Bakery" },
+    { "code": "TP-G", "name": "Amani Pharmacy Ltd", "pin": "P0000000GX", "turnover": 6400000, "regimes": ["VAT"], "entity": "company", "sector": "Retail pharmacy" },
+    { "code": "TP-H", "name": "Tufani Printworks Ltd", "pin": "P0000000HX", "turnover": 8400000, "regimes": ["VAT", "PAYE"], "entity": "company", "sector": "Printing" }
+  ],
+  "mapping": [
+    { "pattern": "Opening balance", "account": "Opening balance (not a transaction)", "type": "transfer" },
+    { "pattern": "Fuliza", "account": "Fuliza — mobile overdraft & repayments", "type": "expense" },
+    { "pattern": "M-Shwari", "account": "M-Shwari — savings & micro-loans", "type": "transfer" },
+    { "pattern": "Charge", "account": "M-Pesa transaction charges", "type": "expense" },
+    { "pattern": "Lipa na M-Pesa", "account": "Sales — Lipa na M-Pesa receipts", "type": "income" },
+    { "pattern": "Paybill", "account": "Paybill — supplier & utility bills", "type": "expense" },
+    { "pattern": "Till", "account": "Sales — till settlement", "type": "income" },
+    { "pattern": "Agent", "account": "Cash — agent deposit / withdrawal", "type": "transfer" },
+    { "pattern": "Send Money", "account": "Cash — P2P send money", "type": "expense" }
+  ],
+  "notEncoded": [
+    "Live KRA iTax / eTIMS / OSCU login or data pull",
+    "Daraja, payments and any paid API",
+    "OCR of PDFs and scanned documents",
+    "User accounts, authentication, multi-tenant backend",
+    "AI chat and SMS scanning",
+    "VAT 8% petroleum rate (out of scope — no fuel lines in v0.1)",
+    "Client-level TOT election status (s.12C(2)) — confirm on iTax"
+  ]
+}

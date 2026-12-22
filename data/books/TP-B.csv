@@ -1,0 +1,10 @@
+ref,date,type,description,amount_kes,etims_invoice_no,account
+BS-001,2026-06-02,sale,Tomato and onion supply — Jina Bora Traders,116000,INV-B-001,Sales
+BS-002,2026-06-05,sale,Greens supply — Mto Wema Hotels,58000,INV-B-002,Sales
+BS-003,2026-06-09,sale,Wholesale vegetable basket — Safi Market,232000,INV-B-003,Sales
+BS-004,2026-06-13,sale,Retail stall sales,34800,INV-B-004,Sales
+BS-005,2026-06-17,sale,Fruit crate supply — Upendo Catering,92800,INV-B-005,Sales
+BS-006,2026-06-22,sale,Contract supply — Mto Wema Hotels,348000,INV-B-006,Sales
+BS-007,2026-06-27,sale,Counter sales,11600,INV-B-007,Sales
+BP-001,2026-06-06,purchase,Packaging and crates (PUR-B-001),46400,E-B-001,Purchases
+BP-002,2026-06-15,purchase,Transport and cooling (PUR-B-002),23200,E-B-002,Purchases
